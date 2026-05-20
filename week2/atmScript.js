@@ -50,3 +50,32 @@ function withdraw() {
             "Wrong PIN";
     }
 }
+
+let visible = false;
+
+$(document).ready(function () {
+
+    $("#balance").hide();
+
+    $("#eyeIcon").click(function () {
+
+        if (visible == false) {
+
+            $("#balance").show();
+
+            $("#eyeIcon").removeClass("fa-eye");
+            $("#eyeIcon").addClass("fa-eye-slash");
+
+            visible = true;
+
+        } else {
+
+            $("#balance").hide();
+
+            $("#eyeIcon").removeClass("fa-eye-slash");
+            $("#eyeIcon").addClass("fa-eye");
+
+            visible = false;
+        }
+    });
+});
