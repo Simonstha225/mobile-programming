@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us</title>
+</head>
+<body style="font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; padding: 0 20px;">
+
+  <h1>Contact Us</h1>
+
+  <div style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px;">
+    <input type="text" id="contact-name" placeholder="Your Name" style="padding: 8px; font-size: 14px;" />
+    <input type="email" id="contact-email" placeholder="Your Email" style="padding: 8px; font-size: 14px;" />
+    <textarea id="contact-message" placeholder="Your Message" rows="4" style="padding: 8px; font-size: 14px; resize: vertical;"></textarea>
+
+    <div style="display: flex; gap: 10px;">
+      <button onclick="submitContact()" style="padding: 8px 16px; cursor: pointer;">Submit</button>
+      <button onclick="updateContact()" style="padding: 8px 16px; cursor: pointer;">Update</button>
+    </div>
+  </div>
+
+  <hr />
+
+  <h2>Submitted Messages</h2>
+  <div id="contacts-list"></div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
